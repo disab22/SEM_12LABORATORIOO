@@ -1,0 +1,8 @@
+C:\Users\ADMIN\OneDrive - Universidad Privada del Norte\2 CICLO\FUNDAMENTOS DE ALGORITMOS - 8454 (Presencial)\SEM12-PRAC_LAB\PRAC_LAB\bin\Debug\PRAC_LAB.exe.config
+C:\Users\ADMIN\OneDrive - Universidad Privada del Norte\2 CICLO\FUNDAMENTOS DE ALGORITMOS - 8454 (Presencial)\SEM12-PRAC_LAB\PRAC_LAB\bin\Debug\PRAC_LAB.exe
+C:\Users\ADMIN\OneDrive - Universidad Privada del Norte\2 CICLO\FUNDAMENTOS DE ALGORITMOS - 8454 (Presencial)\SEM12-PRAC_LAB\PRAC_LAB\bin\Debug\PRAC_LAB.pdb
+C:\Users\ADMIN\OneDrive - Universidad Privada del Norte\2 CICLO\FUNDAMENTOS DE ALGORITMOS - 8454 (Presencial)\SEM12-PRAC_LAB\PRAC_LAB\obj\Debug\PRAC_LAB.csproj.AssemblyReference.cache
+C:\Users\ADMIN\OneDrive - Universidad Privada del Norte\2 CICLO\FUNDAMENTOS DE ALGORITMOS - 8454 (Presencial)\SEM12-PRAC_LAB\PRAC_LAB\obj\Debug\PRAC_LAB.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\OneDrive - Universidad Privada del Norte\2 CICLO\FUNDAMENTOS DE ALGORITMOS - 8454 (Presencial)\SEM12-PRAC_LAB\PRAC_LAB\obj\Debug\PRAC_LAB.exe
+C:\Users\ADMIN\OneDrive - Universidad Privada del Norte\2 CICLO\FUNDAMENTOS DE ALGORITMOS - 8454 (Presencial)\SEM12-PRAC_LAB\PRAC_LAB\obj\Debug\PRAC_LAB.pdb
+C:\Users\ADMIN\OneDrive - Universidad Privada del Norte\2 CICLO\FUNDAMENTOS DE ALGORITMOS - 8454 (Presencial)\SEM12-PRAC_LAB\PRAC_LAB\obj\Debug\PRAC_LAB.exe.config
